@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Jonatas Leme Dos Reis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Jonatas Leme</div>
+        <button id="menu-btn" class="menu-btn">&#9776;</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="section">
+            <div class="container">
+                <h1>Desenvolvedor Back-end Python</h1>
+                <h2>FastAPI | Oracle DB | Integrações e Automação</h2>
+                <p>Com uma sólida vivência corporativa de quase 14 anos que me trouxe maturidade profissional, visão de negócios e facilidade para resolver problemas complexos sob pressão.</p>
+                <p>Após uma longa trajetória de estabilidade e crescimento interno, fiz a transição oficial para a engenharia de software, assumindo demandas críticas de back-end. Minha especialidade é estruturar o fluxo de dados nos bastidores, criando APIs rápidas e conectando sistemas legados a novas tecnologias com segurança e performance.</p>
+                
+                <h3>🛠️ Minha Stack e Ferramentas:</h3>
+                <ul>
+                    <li><strong>Back-end:</strong> Python, FastAPI (criação e documentação de APIs RESTful).</li>
+                    <li><strong>Banco de Dados:</strong> Forte vivência com bancos robustos e relacionais (Oracle, SQL).</li>
+                    <li><strong>Infra e Automação:</strong> Deploy em servidores Windows (PM2), manipulação avançada de arquivos/ETL e criação de rotinas automatizadas.</li>
+                    <li><strong>Lógica Algorítmica & IoT:</strong> Desenvolvimento de estratégias de automação (Python/C++) e projetos práticos de integração de hardware utilizando Arduino Uno.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="formacao" class="section">
+            <div class="container">
+                <h2>Formação e Experiência</h2>
+                <div class="card">
+                    <h3>UNINTER Centro Universitário Internacional</h3>
+                    <p><strong>Curso:</strong> Tecnólogo, Análise e Desenvolvimento de Sistemas (ADS)</p>
+                    <p><strong>Período:</strong> Jun 2025 – Jun 2027</p>
+                </div>
+                <div class="card">
+                    <h3>Branyl Indústria Têxtil</h3>
+                    <p><strong>Cargo:</strong> Desenvolvedor Back-end (Experiência prévia com quase 14 anos de atuação corporativa na empresa).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2>Meu Portfólio</h2>
+                <div class="grid-portfolio">
+                    <div class="card">
+                        <h3>TradeBot PRO - Backend (Python)</h3>
+                        <p>Motor principal de automação de trading. Desenvolvido com FastAPI para comunicação em tempo real com o MetaTrader 5, processamento de dados de mercado (VSA) e envio de alertas via Telegram.</p>
+                        <a href="https://github.com/ninomal/metabotgrafics" target="_blank" class="btn">Ver no GitHub</a>
+                    </div>
+                    <div class="card">
+                        <h3>TradeBot PRO - Dashboard (React)</h3>
+                        <p>Interface gráfica de alta performance para o TradeBot. Apresenta gráficos financeiros interativos com destaque em tempo real de volume (VSA) e painel de controle do robô.</p>
+                        <a href="https://github.com/ninomal/metatrader-front-end" target="_blank" class="btn">Ver no GitHub</a>
+                    </div>
+                    <div class="card">
+                        <h3>Integração MT5 & WhatsApp API</h3>
+                        <p>Ferramenta de análise dinâmica. Como as GUIs nativas do MetaTrader não utilizam front-end web, este projeto gera gráficos via Python (pandas_ta) e automatiza o envio de alertas e capturas de tela diretamente para o WhatsApp.</p>
+                        <a href="https://github.com/ninomal/metatrader5" target="_blank" class="btn">Ver no GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <p>Aberto a novas oportunidades remotas (nacionais ou internacionais).</p>
+                
+                <div style="margin-top: 20px; margin-bottom: 40px; background-color: var(--surface-color); padding: 20px; border-radius: 8px; border: 1px solid #333;">
+                    <h3 style="margin-bottom: 15px;">Meus Contatos Diretos:</h3>
+                    <p style="margin-bottom: 10px;">📧 <strong>E-mail:</strong> <a href="mailto:nino_mrt@hotmail.com" style="color: var(--accent-color); text-decoration: none;">nino_mrt@hotmail.com</a></p>
+                    <p style="margin-bottom: 10px;">📱 <strong>WhatsApp:</strong> <a href="https://wa.me/55019994855921" target="_blank" style="color: var(--accent-color); text-decoration: none;">Clique aqui para me chamar</a></p>
+                    <p style="margin-bottom: 10px;">💼 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/jonatas-leme-dos-reis-6287a73b4" target="_blank" style="color: var(--accent-color); text-decoration: none;">Acessar meu Perfil</a></p>
+                    <p>🐙 <strong>GitHub:</strong> <a href="https://github.com/ninomal" target="_blank" style="color: var(--accent-color); text-decoration: none;">github.com/ninomal</a></p>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid #333; margin-bottom: 30px;">
+
+                <h3>Envie uma mensagem </h3>
+                <form id="form-contato">
+                    <div class="input-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" placeholder="usuario@dominio.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" rows="5" placeholder="Como posso ajudar?"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jonatas Leme Dos Reis. Desenvolvido para a disciplina de Fundamentos da Programação Web.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
